@@ -1,31 +1,28 @@
-#include <iostream>
-#include <string>
-
+#include<bits/stdc++.h>
 using namespace std;
-
 int main(){
     int t;
-    cin >> t;
+    cin>>t;
 
-    while ((t--) > 0){
-
+    while(t--){
         string s;
-        cin >> s;
+        cin>>s;
 
-        int sum1 = 0;
-        int sum2 = 0;
+        int l=0;
+        int r =5;
 
-        for (int i = 0; i < 3; i++){
-            sum1 += s[i]-'0';
+        int suml=0;
+        int sumr = 0;
+
+        while(l<r){
+            suml += s[l];
+            sumr += s[r];
+            l++;
+            r--;
         }
-        for (int i = 3; i < s.length(); i++){
-            sum2 += s[i]-'0';
-        }
-        
-        if (sum1 == sum2)
-        cout << "YES"<<"\n";
-        else
-        cout << "NO"<<"\n";
+
+        if(suml == sumr) cout<<"YES"<<endl;
+        else cout<<"NO"<<endl;
     }
     return 0;
 }

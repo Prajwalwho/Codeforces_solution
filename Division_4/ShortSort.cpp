@@ -1,20 +1,17 @@
 #include<bits/stdc++.h>
 using namespace std;
+
 int main(){
     int t;
     cin>>t;
 
     while(t--){
-        string s;
+        string s ;
         cin>>s;
-        
-        char i ='i';
 
-        s.erase(s.size()-2);
+        if(s[0]=='a' || s[1]=='b' || s[2]=='c')cout<<"YES"<<endl;
+        else cout<<"NO"<<endl;
 
-        s += i;
-
-        cout<<s<<endl;
 
     }
     return 0;

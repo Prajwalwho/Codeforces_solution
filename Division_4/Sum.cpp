@@ -1,4 +1,4 @@
-#include<iostream>
+#include<bits/stdc++.h>
 using namespace std;
 int main(){
     int t;
@@ -8,7 +8,7 @@ int main(){
         int a,b,c;
         cin>>a>>b>>c;
 
-        if(a==b+c || b==c+a || c==a+b) cout<<"YES"<<endl;
+        if(a+b==c || a+c==b || b+c==a )cout<<"YES"<<endl;
         else cout<<"NO"<<endl;
     }
     return 0;
